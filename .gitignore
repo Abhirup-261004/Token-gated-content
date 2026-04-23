@@ -1,0 +1,9 @@
+.env
+frontend/.env
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# Rust / Soroban
+contract/target/
